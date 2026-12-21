@@ -22,6 +22,7 @@
 | **Company** | Amazon Web Services Vietnam Co., Ltd. |
 | **Position** | FCJ Cloud Intern |
 | **Duration** | September 2025 - November 2025 |
+| **Certificate** | [View the on-the-job training (OJT) certificate (PDF)](static/certificates/nguyen-van-truong-ojt.pdf) |
 
 ---
 

@@ -28,6 +28,10 @@ chapter: false
 
 ![Your profile picture](/images/avatar.jpg)
 
+### Internship Certificate
+
+[View Nguyễn Văn Trường’s on-the-job training (OJT) certificate (PDF, 1.5 MB)](certificates/nguyen-van-truong-ojt.pdf)
+
 ### Report Content
 
 1. [Worklog](1-Worklog/)

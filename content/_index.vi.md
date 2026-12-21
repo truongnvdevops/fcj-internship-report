@@ -28,6 +28,10 @@ chapter: false
 
 ![Ảnh đại diện của bạn](/images/avatar.jpg)
 
+### Chứng chỉ thực tập
+
+[Xem chứng chỉ thực tập OJT của Nguyễn Văn Trường (PDF, 1,5 MB)](../certificates/nguyen-van-truong-ojt.pdf)
+
 ### Nội dung báo cáo
 
 1. [Worklog](1-Worklog/)
