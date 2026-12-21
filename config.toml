@@ -1,0 +1,52 @@
+baseURL = "https://truongnvdevops.github.io/fcj-internship-report/"
+relativeURLs = true
+canonifyURLs = true
+
+theme = "hugo-theme-learn"
+
+languageCode = "en"
+defaultContentLanguageInSubdir = false
+defaultContentLanguage = "en"
+hasCJKLanguage = true
+
+[outputs]
+home = [ "HTML", "RSS", "JSON"]
+
+[params]
+  themeVariant = "workshop"
+  description = "First Cloud Journey internship report at AWS Vietnam: weekly worklogs, Vietnamese translations of AWS articles, and a workshop on deploying EveryoneCook with AWS CDK."
+  author = "truongnvse182034@fpt.edu.vn"
+  showVisitedLinks = true
+  disableBreadcrumb = false
+  disableNextPrev = false
+
+[languages]
+  [languages.en]
+  title = "Internship Report"
+  weight = 1
+  languageName = "English"
+
+  [[languages.en.menu.shortcuts]]
+  name = "<i class='fab fa-facebook'></i> AWS Study Group"
+  identifier = "AWS Study Group FB"
+  url = "https://www.facebook.com/groups/awsstudygroupfcj/"
+  weight = 20
+
+  [languages.vi]
+  title = "Báo cáo thực tập"
+  weight = 2
+  languageName = "Tiếng Việt"
+
+  [languages.vi.params]
+  description = "Báo cáo thực tập First Cloud Journey tại AWS Việt Nam: nhật ký theo tuần, các bài viết AWS được dịch sang tiếng Việt và workshop triển khai ứng dụng EveryoneCook bằng AWS CDK."
+
+  [[languages.vi.menu.shortcuts]]
+  name = "<i class='fab fa-facebook'></i> AWS Study Group"
+  identifier = "AWS Study Group FB"
+  url = "https://www.facebook.com/groups/awsstudygroupfcj/"
+  weight = 20
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
